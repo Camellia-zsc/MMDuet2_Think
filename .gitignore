@@ -1,0 +1,41 @@
+﻿# MMDuet2 benchmark data and outputs
+MMDuet2/proactive_eval/data/
+MMDuet2/proactive_eval/outputs/
+MMDuet2_Think/proactive_eval/data/
+MMDuet2_Think/proactive_eval/outputs/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+
+# Experiment outputs
+**/wandb/
+**/runs/
+**/logs/
+**/checkpoints/
+
+# Model weights
+**/*.safetensors
+**/*.ckpt
+**/*.pth
+**/*.pt
+**/pytorch_model*.bin
+
+# Large videos and archives
+**/*.mp4
+**/*.avi
+**/*.mov
+**/*.mkv
+**/*.tar
+**/*.tar.gz
+**/*.partaa
+**/*.partab
+**/*.partac
+**/*.partad
+**/*.partae
+
+# Secrets
+**/.env
+**/*token*
+**/*credentials*

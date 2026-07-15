@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug ThinkStream demo_local",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/demo_local.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "python": "/home/workspace/ypq/miniconda3/envs/thinkstream/bin/python",
+      "env": {
+        "CUDA_VISIBLE_DEVICES": "0",
+
+        "CUDA_HOME": "/home/workspace/ypq/miniconda3/envs/thinkstream",
+        "PATH": "/home/workspace/ypq/miniconda3/envs/thinkstream/bin:${env:PATH}",
+        "LD_LIBRARY_PATH": "/home/workspace/ypq/miniconda3/envs/thinkstream/lib64:/usr/lib/x86_64-linux-gnu:${env:LD_LIBRARY_PATH}",
+        "LIBRARY_PATH": "/home/workspace/ypq/miniconda3/envs/thinkstream/lib64:/usr/lib/x86_64-linux-gnu:${env:LIBRARY_PATH}",
+
+        "HF_HOME": "/home/workspace/zsc/hf_cache",
+        "HF_HUB_DISABLE_XET": "1",
+        "HF_HUB_DISABLE_TELEMETRY": "1",
+
+        "http_proxy": "http://127.0.0.1:1081",
+        "https_proxy": "http://127.0.0.1:1081",
+        "HTTP_PROXY": "http://127.0.0.1:1081",
+        "HTTPS_PROXY": "http://127.0.0.1:1081"
+      }
+    }
+  ]
+}

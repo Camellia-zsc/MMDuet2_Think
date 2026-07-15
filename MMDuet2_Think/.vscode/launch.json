@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "MMDuet2 API Server Debug",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/demo/api_server.py",
+            "cwd": "${workspaceFolder}/demo",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "subProcess": false,
+            "args": [
+                "--llm_pretrained",
+                "/home/workspace/zsc/models/MMDuet2",
+                "--port",
+                "8000",
+                "--num_frames_per_turn",
+                "2",
+                "--attn_implementation",
+                "flash_attention_2"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/proactive_eval:${env:PYTHONPATH}",
+                "HF_HOME": "/home/workspace/zsc/hf_cache",
+                "CUDA_VISIBLE_DEVICES": "0"
+            }
+        }
+    ]
+}
